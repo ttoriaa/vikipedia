@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T08:51:20.460630+00:00",
+  "generated_at": "2026-12-24T08:56:30.431080+00:00",
   "source": "https://github.com/ttoriaa",
   "projects": [
     {
@@ -11,7 +11,7 @@
       "repo_url": "https://github.com/ttoriaa/vikipedia",
       "language": "HTML",
       "category": "Project",
-      "pushed_at": "2026-12-23T07:36:23Z"
+      "pushed_at": "2026-12-24T07:40:28Z"
     },
     {
       "name": "automotive-benchmarking",
@@ -22,7 +22,18 @@
       "repo_url": "https://github.com/ttoriaa/automotive-benchmarking",
       "language": "HTML",
       "category": "Project",
-      "pushed_at": "2026-12-23T07:02:42Z"
+      "pushed_at": "2026-12-24T07:16:58Z"
+    },
+    {
+      "name": "C7-OTA-Hub",
+      "description": "",
+      "url": "https://ttoriaa.github.io/C7-OTA-Hub/",
+      "url_type": "pages",
+      "target_label": "Live",
+      "repo_url": "https://github.com/ttoriaa/C7-OTA-Hub",
+      "language": "HTML",
+      "category": "Project",
+      "pushed_at": "2026-12-23T08:52:43Z"
     },
     {
       "name": "shimai-podcast-site",
@@ -34,17 +45,6 @@
       "language": "JavaScript",
       "category": "Project",
       "pushed_at": "2026-12-23T06:23:37Z"
-    },
-    {
-      "name": "C7-OTA-Hub",
-      "description": "",
-      "url": "https://ttoriaa.github.io/C7-OTA-Hub/",
-      "url_type": "pages",
-      "target_label": "Live",
-      "repo_url": "https://github.com/ttoriaa/C7-OTA-Hub",
-      "language": "HTML",
-      "category": "Project",
-      "pushed_at": "2026-12-22T09:05:59Z"
     },
     {
       "name": "VikipediAi",
